@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CHILE MEGA • Geo • Resources • Impacts • Culture</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- BACKGROUNDS -->
+  <div class="bg-wave bg-blue"></div>
+  <div class="bg-wave bg-white"></div>
+  <div class="bg-wave bg-red"></div>
+  <div class="parallax-andes" aria-hidden="true">
+    <svg viewBox="0 0 1200 240" preserveAspectRatio="none">
+      <path d="M0,200 L100,140 L160,170 L240,120 L300,160 L380,90 L460,150 L560,100 L640,140 L720,80 L820,150 L920,110 L1040,160 L1200,120 L1200,240 L0,240 Z" class="ridge"/>
+      <path d="M0,220 L120,160 L210,190 L290,140 L370,170 L450,130 L540,170 L640,130 L740,170 L840,120 L950,170 L1050,130 L1200,160 L1200,240 L0,240 Z" class="ridge2"/>
+    </svg>
+  </div>
+
+  <header class="hero">
+    <!-- Bandeira correta (2:3) -->
+    <svg class="flag-svg" viewBox="0 0 3 2" aria-label="Flag of Chile">
+      <!-- fundo vermelho metade inferior -->
+      <rect x="0" y="1" width="3" height="1" fill="#D52B1E"/>
+      <!-- branco metade superior direita -->
+      <rect x="1" y="0" width="2" height="1" fill="#FFFFFF"/>
+      <!-- cantão azul 1x1 -->
+      <rect x="0" y="0" width="1" height="1" fill="#0039A6"/>
+      <!-- estrela -->
+      <polygon points="0.5,0.18 0.56,0.36 0.75,0.36 0.60,0.47 0.66,0.65 0.5,0.54 0.34,0.65 0.40,0.47 0.25,0.36 0.44,0.36"
+               fill="#FFFFFF"/>
+    </svg>
+
+    <h1 class="mega-title">Welcome to <span>CHILE</span>!</h1>
+    <p class="subtitle">Location • Natural Resources • Impacts • Culture • Extras</p>
+
+    <div class="hero-actions">
+      <button id="partyBtn" class="btn glow">🎉 Party Mode</button>
+      <button id="factBtn" class="btn fact">💡 Fun Fact</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab is-active" data-target="location">🌍 Location & Geographic Features</button>
+    <button class="tab" data-target="resources">⛏️ Natural Resources</button>
+    <button class="tab" data-target="impacts">⚠️ Impacts of Resource Use</button>
+    <button class="tab" data-target="culture">🎭 Cultural Characteristics</button>
+    <button class="tab" data-target="climate">🌤️ Climate Zones</button>
+    <button class="tab" data-target="economy">💼 Economy & Exports</button>
+    <button class="tab" data-target="tourism">🧭 Cities & Tourism</button>
+  </nav>
+
+  <main>
+    <!-- LOCATION -->
+    <section id="location" class="panel is-active">
+      <h2 class="boom">🌍 Location & Geographic Features</h2>
+      <div class="grid">
+        <article class="card flip">
+          <h3>Where is it?</h3>
+          <ul>
+            <li>West coast of <strong>South America</strong>, hugging the Pacific Ocean.</li>
+            <li>Borders: <strong>Peru</strong> (N), <strong>Bolivia</strong> (NE), <strong>Argentina</strong> (E), <strong>Pacific</strong> (W).</li>
+            <li>Shape: ~4,300 km long × ~180 km wide on average (ultra-slim).</li>
+            <li>Capital: <strong>Santiago</strong> (Central Valley) — ~7+ million in metro area.</li>
+            <li>Time zones: continental Chile (UTC-4/-3 DST) + remote islands (UTC-6).</li>
+            <li>Plates: Nazca subducting under South America → frequent <strong>earthquakes</strong> & volcanoes.</li>
+          </ul>
+        </article>
+
+        <article class="card flip delay1">
+          <h3>Signature Landscapes</h3>
+          <ul>
+            <li><strong>Atacama Desert</strong> — hyper-arid; salt flats, geysers, ALMA observatory, lithium brines.</li>
+            <li><strong>Andes Mountains</strong> — Aconcagua region nearby; skiing, glaciers, active volcanism.</li>
+            <li><strong>Central Valley</strong> — Mediterranean climate; grapes/wine, olives, fruits; main cities.</li>
+            <li><strong>Lakes & Rivers South</strong> — temperate rainforests, volcano cones, black-sand beaches.</li>
+            <li><strong>Patagonia & Fjords</strong> — Torres del Paine, ice fields, fjords, marine wildlife.</li>
+            <li><strong>Rapa Nui</strong> (Easter Island) — Polynesian culture & Moai statues 🗿.</li>
+          </ul>
+        </article>
+
+        <!-- Troquei o mapa por um gráfico útil -->
+        <article class="card flip delay2">
+          <h3>Exports Breakdown (illustrative)</h3>
+          <div class="donut-wrap">
+            <div class="donut"
+                 aria-label="Exports: Copper 50%, Other Mining 15%, Agriculture 12%, Fisheries 10%, Forestry 8%, Other 5%">
+              <div class="donut-hole"></div>
+            </div>
+            <ul class="legend">
+              <li><span class="swatch sw1"></span>Copper (50%)</li>
+              <li><span class="swatch sw2"></span>Other Mining (15%)</li>
+              <li><span class="swatch sw3"></span>Agriculture (12%)</li>
+              <li><span class="swatch sw4"></span>Fisheries (10%)</li>
+              <li><span class="swatch sw5"></span>Forestry (8%)</li>
+              <li><span class="swatch sw6"></span>Other (5%)</li>
+            </ul>
+          </div>
+          <p class="note small">Numbers are rounded for classroom visualization.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section id="resources" class="panel">
+      <h2 class="boom">⛏️ Natural Resources Available</h2>
+      <div class="grid">
+        <article class="card pop">
+          <h3>Mining Kings</h3>
+          <ul>
+            <li><strong>Copper</strong> #1 globally (Escondida, Chuquicamata, Collahuasi, El Teniente).</li>
+            <li><strong>Lithium</strong> (Atacama salt flats) for EV batteries 🔋.</li>
+            <li>Molybdenum, gold, silver, iodine; historical nitrates in the north.</li>
+          </ul>
+        </article>
+        <article class="card pop delay1">
+          <h3>Energy & Nature</h3>
+          <ul>
+            <li><strong>Hydropower</strong> from Andean rivers; large dams + run-of-river.</li>
+            <li><strong>Solar</strong> boom in Atacama; <strong>wind</strong> in Biobío/Magallanes; emerging green hydrogen.</li>
+            <li><strong>Forestry</strong> (radiata pine/eucalyptus) and freshwater resources.</li>
+          </ul>
+        </article>
+        <article class="card pop delay2">
+          <h3>Food & Sea</h3>
+          <ul>
+            <li><strong>Fisheries & aquaculture</strong> (salmon, mussels) with cold Humboldt Current.</li>
+            <li>Agriculture: <strong>wine</strong>, grapes, apples, cherries, berries, olives, avocados.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Copper stays the export king; renewables are the fastest-growing energy sources.</p>
+    </section>
+
+    <!-- IMPACTS -->
+    <section id="impacts" class="panel">
+      <h2 class="boom">⚠️ Impacts Caused by Use of Natural Resources</h2>
+      <div class="grid">
+        <article class="card shake">
+          <h3>Environmental</h3>
+          <ul>
+            <li>Mining: tailings risk, dust, and heavy water use in arid zones.</li>
+            <li>Lithium brines: alter salt-flat hydrology; stress on flamingos & communities.</li>
+            <li>Forestry: plantation monocultures reduce biodiversity & water infiltration.</li>
+            <li>Fisheries: overfishing & aquaculture waste affecting fjords.</li>
+            <li>Hydropower: dams fragment rivers and fish migration routes.</li>
+            <li>Urban air pollution in Santiago during winter inversions.</li>
+          </ul>
+        </article>
+        <article class="card shake delay1">
+          <h3>Social & Economic</h3>
+          <ul>
+            <li>Regional inequality around mining hubs; boom–bust cycles.</li>
+            <li>Indigenous rights & water governance (Atacameño/Likanantay, Mapuche).</li>
+            <li>Tourism vs. conservation trade-offs in Patagonia.</li>
+          </ul>
+        </article>
+        <article class="card shake delay2">
+          <h3>Mitigation & Policies</h3>
+          <ul>
+            <li>Environmental Impact Assessments; stricter tailings management.</li>
+            <li>Decarbonization plan with <strong>solar/wind</strong> build-out & coal phase-down.</li>
+            <li>Native Forest Law, reforestation, marine protected areas.</li>
+            <li>Air-quality plans & public transport in metro areas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CULTURE -->
+    <section id="culture" class="panel">
+      <h2 class="boom">🎭 Cultural Characteristics</h2>
+      <div class="grid">
+        <article class="card swirl">
+          <h3>People & Language</h3>
+          <ul>
+            <li>Main language: <strong>Spanish</strong> (fast rhythm + Chilean slang).</li>
+            <li>Indigenous peoples: <strong>Mapuche</strong>, <strong>Aymara</strong>, <strong>Rapa Nui</strong>, Diaguita, Kawésqar.</li>
+            <li>Values: family, community, resilience (earthquake culture).</li>
+          </ul>
+        </article>
+        <article class="card swirl delay1">
+          <h3>Traditions</h3>
+          <ul>
+            <li>National dance: <strong>Cueca</strong>; countryside: <strong>huasos</strong> (cowboys).</li>
+            <li><strong>Fiestas Patrias</strong> (Sept 18–19): kites, BBQ, rodeo, cueca everywhere.</li>
+            <li>Food: empanadas, asado, cazuela, completos; drinks: wine, mote con huesillo.</li>
+          </ul>
+        </article>
+        <article class="card swirl delay2">
+          <h3>Arts & Icons</h3>
+          <ul>
+            <li>Nobel poets: <strong>Gabriela Mistral</strong> & <strong>Pablo Neruda</strong>.</li>
+            <li>Music: <em>Nueva Canción</em> (Víctor Jara) → modern rock/pop/rap.</li>
+            <li>Rapa Nui’s <strong>Moai</strong> statues 🗿 and Polynesian heritage.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CLIMATE -->
+    <section id="climate" class="panel">
+      <h2 class="boom">🌤️ Climate Zones (north → south)</h2>
+      <div class="grid">
+        <article class="card pop">
+          <h3>Atacama (North)</h3>
+          <p>Hyper-arid; clear skies for astronomy & mega solar farms; big day–night temperature swing.</p>
+        </article>
+        <article class="card pop delay1">
+          <h3>Central Valley</h3>
+          <p>Mediterranean: dry summers + rainy winters → perfect for grapes, olives & fruit.</p>
+        </article>
+        <article class="card pop delay2">
+          <h3>South & Patagonia</h3>
+          <p>Cool, rainy, and windy; temperate rainforests, glaciers, fjords & abundant hydropower.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ECONOMY -->
+    <section id="economy" class="panel">
+      <h2 class="boom">💼 Economy & Exports</h2>
+      <div class="grid">
+        <article class="card flip">
+          <h3>Key Sectors</h3>
+          <ul>
+            <li>Mining (copper/lithium), agriculture (wine/fruit), forestry, fishing, tourism, services.</li>
+            <li>Open-economy policy; many free-trade agreements.</li>
+          </ul>
+        </article>
+        <article class="card flip delay1">
+          <h3>Top Export Items</h3>
+          <ul class="chips">
+            <li>Copper</li><li>Refined Copper</li><li>Lithium Carbonate</li>
+            <li>Salmon</li><li>Wine</li><li>Fruit</li><li>Wood/Pulp</li>
+          </ul>
+        </article>
+        <article class="card flip delay2">
+          <h3>Challenges Ahead</h3>
+          <ul>
+            <li>Reduce commodity dependence; add value (processing, batteries, green tech).</li>
+            <li>Water security & climate risks for farming.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TOURISM -->
+    <section id="tourism" class="panel">
+      <h2 class="boom">🧭 Cities & Tourism Highlights</h2>
+      <div class="grid">
+        <article class="card shake">
+          <h3>Major Cities</h3>
+          <ul>
+            <li><strong>Santiago</strong> — museums, business, Andes skyline.</li>
+            <li><strong>Valparaíso</strong> — hills, funiculars, street art, port life.</li>
+            <li><strong>Concepción</strong> — industry, universities, Bio-Bío river.</li>
+          </ul>
+        </article>
+        <article class="card shake delay1">
+          <h3>Bucket-List Spots</h3>
+          <ul>
+            <li>Atacama (Valle de la Luna, ALMA).</li>
+            <li>Lakes District (Puerto Varas, Chiloé).</li>
+            <li>Patagonia (Torres del Paine, Carretera Austral).</li>
+            <li>Rapa Nui (Moai & Polynesian culture).</li>
+          </ul>
+        </article>
+        <article class="card shake delay2">
+          <h3>Why Unique?</h3>
+          <p>From the world’s <em>driest desert</em> to icy <em>fjords</em> in one country — contrast overload.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><!-- (texto removido a pedido) --></footer>
+
+  <!-- POPUP -->
+  <div id="popup" class="popup hidden" role="dialog" aria-modal="true">
+    <div class="popup-content">
+      <h3>💡 Fun Fact — Atacama!</h3>
+      <p>The Atacama Desert is so dry that some stations recorded <strong>0 rain</strong> for decades. Astronomers love its crystal-clear skies.</p>
+      <button id="closePopup" class="btn">Close</button>
+    </div>
+  </div>
+
+  <canvas id="confetti" class="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

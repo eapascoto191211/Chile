@@ -1,0 +1,111 @@
+:root{
+  --blue:#0039A6;
+  --red:#D52B1E;
+  --white:#ffffff;
+  --card:#111727f2;
+  --muted:#cde1ff;
+  --shadow:0 30px 80px rgba(0,0,0,.35);
+}
+
+/* Reset */
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0; color:#f8fbff;
+  font:16px/1.6 "Inter",system-ui,Segoe UI,Roboto,Arial,sans-serif;
+  overflow-x:hidden; background:#08101f;
+}
+
+/* Flag waves */
+.bg-wave{ position:fixed; inset:0; transform:skewY(-6deg); pointer-events:none; z-index:-3; animation:drift 18s ease-in-out infinite alternate; opacity:.85;}
+.bg-blue{ background:linear-gradient(140deg, var(--blue) 0%, #0948cf 100%); clip-path:polygon(0 0,100% 0,100% 40%,0 55%);}
+.bg-white{ background:linear-gradient(140deg,#fdfdfd 0%, #cfe0ff 100%); clip-path:polygon(0 35%,100% 20%,100% 75%,0 90%); mix-blend-mode:screen;}
+.bg-red{ background:linear-gradient(140deg, var(--red) 0%, #ff5a3b 100%); clip-path:polygon(0 75%,100% 60%,100% 100%,0 100%);}
+@keyframes drift{0%{transform:skewY(-6deg) translateY(-10px);}100%{transform:skewY(-6deg) translateY(10px);}}
+
+/* Andes */
+.parallax-andes{ position:fixed; left:0; right:0; bottom:0; height:240px; z-index:-2; opacity:.28;}
+.parallax-andes svg{ width:100%; height:100%; }
+.ridge{ fill:#0f1a33;} .ridge2{fill:#0c1328;}
+
+/* Hero */
+.hero{ padding:36px 20px 6px; text-align:center; position:relative; }
+.flag-svg{ width:120px; height:auto; display:block; margin:0 auto 10px; box-shadow:var(--shadow); border:3px solid #fff; }
+.mega-title{ font-size: clamp(28px, 5vw, 54px); margin:8px 0 4px; text-shadow:0 6px 28px rgba(0,0,0,.4);}
+.mega-title span{ background:linear-gradient(90deg,#fff 0%,#cfe3ff 40%,#fff 60%); -webkit-background-clip:text; color:transparent; }
+.subtitle{ color:var(--muted); margin:0 0 8px; }
+.hero-actions{ display:flex; gap:10px; justify-content:center; margin:12px 0; }
+.btn{ border:none; border-radius:14px; padding:10px 16px; cursor:pointer; background:#142041; color:#fff; box-shadow:0 8px 30px rgba(0,0,0,.25); transition:.2s transform,.2s filter,.2s background;}
+.btn:hover{ transform:translateY(-2px); filter:brightness(1.06); }
+.btn.glow{ background:linear-gradient(90deg,var(--red),var(--blue)); box-shadow:0 10px 40px rgba(213,43,30,.45),0 10px 40px rgba(0,57,166,.35) inset; }
+/* CONTRASTE ALTO p/ Fun Fact */
+.btn.fact{ background:#FFD166; color:#231a00; box-shadow:0 8px 26px rgba(255,209,102,.45); }
+
+/* Tabs */
+.tabs{ margin:8px auto 0; padding:0 16px; max-width:1200px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center;}
+.tab{ background:rgba(17,23,39,.78); color:#eaf2ff; border:1px solid #30406a; border-radius:999px; padding:10px 14px; cursor:pointer; transition:.15s transform,.25s background;}
+.tab:hover{ transform:translateY(-2px) scale(1.03); background:rgba(17,23,39,.95);}
+.tab.is-active{ background:linear-gradient(90deg,#163170,#15274f); border-color:#4966a8; }
+
+/* Panels */
+main{ max-width:1200px; margin:18px auto 40px; padding:0 16px;}
+.panel{ display:none; background:var(--card); border:1px solid #2c3b63; border-radius:18px; padding:28px; box-shadow:var(--shadow); min-height:480px;}
+.panel.is-active{ display:block; animation:enter .8s cubic-bezier(.2,.8,.2,1);}
+@keyframes enter{0%{opacity:0; transform:translateY(40px) scale(.98) rotateX(6deg)}60%{opacity:1; transform:translateY(-6px) scale(1.01)}100%{transform:translateY(0) scale(1)}}
+.boom{ font-size:clamp(20px,2.4vw,30px); margin:0 0 12px; }
+
+.grid{ display:grid; grid-template-columns:repeat(12,1fr); gap:16px;}
+.card{ grid-column:span 12; background:#0f1832; border:1px solid #26365f; border-radius:16px; padding:18px;}
+.card h3{ margin:0 0 8px;}
+.card p, .card li{ color:#d7e8ff; }
+.small{ font-size:.92rem; }
+.note{ margin-top:10px; color:#ffdf9b; }
+
+/* Donut chart */
+.donut-wrap{ display:flex; gap:18px; align-items:center; flex-wrap:wrap;}
+.donut{ width:210px; height:210px; border-radius:50%;
+  background: conic-gradient(
+    #7db2ff 0 50%,        /* Copper */
+    #9ad1ff 50% 65%,      /* Other Mining */
+    #a3ffbf 65% 77%,      /* Agriculture */
+    #ffd08a 77% 87%,      /* Fisheries */
+    #ffa0a0 87% 95%,      /* Forestry */
+    #c7cbe4 95% 100%      /* Other */
+  );
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.donut-hole{ width:120px; height:120px; border-radius:50%; background:#0f1832; position:relative; left:45px; top:45px; box-shadow: inset 0 0 0 2px #2a3a63;}
+.legend{ list-style:none; padding-left:0; display:grid; grid-template-columns:repeat(2,minmax(140px,1fr)); gap:8px;}
+.legend .swatch{ display:inline-block; width:14px; height:14px; border-radius:3px; margin-right:8px; vertical-align:middle;}
+.sw1{background:#7db2ff;} .sw2{background:#9ad1ff;} .sw3{background:#a3ffbf;}
+.sw4{background:#ffd08a;} .sw5{background:#ffa0a0;} .sw6{background:#c7cbe4;}
+
+/* Animation helpers */
+.flip{ animation: cardFlip .9s ease; transform-origin:50% 50%;}
+.flip.delay1{ animation-delay:.12s } .flip.delay2{ animation-delay:.24s }
+@keyframes cardFlip{ 0%{transform:rotateY(90deg); opacity:0} 60%{transform:rotateY(-6deg); opacity:1} 100%{transform:rotateY(0)} }
+.pop{ animation: popIn .7s ease; } .pop.delay1{ animation-delay:.12s } .pop.delay2{ animation-delay:.24s }
+@keyframes popIn{ 0%{transform:scale(.6) translateY(40px); opacity:0} 80%{transform:scale(1.03)} 100%{transform:scale(1); opacity:1} }
+.shake{ animation: shakeIn 1s ease; } .shake.delay1{animation-delay:.1s} .shake.delay2{animation-delay:.2s}
+@keyframes shakeIn{ 0%{opacity:0; transform:translateX(-40px) rotate(-6deg)} 50%{opacity:1} 70%{transform:translateX(6px) rotate(2deg)} 100%{transform:translateX(0) rotate(0)} }
+.swirl{ animation: swirlIn .9s ease; } .swirl.delay1{animation-delay:.1s} .swirl.delay2{animation-delay:.2s}
+@keyframes swirlIn{ 0%{opacity:0; transform:scale(.7) rotate(-18deg)} 80%{transform:scale(1.05)} 100%{opacity:1; transform:scale(1) rotate(0)} }
+
+/* Responsive grid */
+@media (min-width: 820px){
+  #location .card{ grid-column:span 4; }
+  #resources .card{ grid-column:span 4; }
+  #impacts .card{ grid-column:span 4; }
+  #culture .card{ grid-column:span 4; }
+  #climate .card{ grid-column:span 4; }
+  #economy .card{ grid-column:span 4; }
+  #tourism .card{ grid-column:span 4; }
+}
+
+.footer{ height:24px; } /* apenas espaço – texto removido */
+
+.popup{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,.6); }
+.popup.hidden{ display:none; }
+.popup-content{ width:min(560px,92vw); background:#0e1732; border:1px solid #2b3b64; border-radius:16px; padding:20px;
+  box-shadow:var(--shadow); text-align:center; animation: popIn .6s ease; }
+.confetti{ position:fixed; inset:0; pointer-events:none; }
